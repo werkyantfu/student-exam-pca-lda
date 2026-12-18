@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# Student Exam & Study Dataset - Dimensionality Reduction (PCA and LDA)
 
 ## Overview
@@ -26,3 +27,6 @@ python pca_lda_new.py
 - PCA keeps about 95% of the variance (PC 1 about 92%, PC 2 about 3%).
 - PCA separates the three groups without using labels, because the four scores rise and fall together.
 - LDA uses the labels and separates the groups slightly more clearly.
+=======
+# student-exam-pca-lda
+>>>>>>> 7379d1364235216657c64332e0aceb51a4be4556

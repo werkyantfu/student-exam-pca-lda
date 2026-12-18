@@ -6,7 +6,7 @@
 - [ ] README.md and requirements.txt are present
 
 ## Commands
-1. Create an empty repository on github.com (for example: student-exam-pca-lda).
+1. Create an empty repository on github.com named student-exam-pca-lda.
 2. In the project folder run:
 ```
 git init
@@ -16,5 +16,5 @@ git branch -M main
 git remote add origin https://github.com/werkyantfu/student-exam-pca-lda.git
 git push -u origin main
 ```
-3. Replace werkyantfu and the repository name with your own.
-4. Send the repository link to your teacher.
+3. Send the repository link to your teacher:
+https://github.com/werkyantfu/student-exam-pca-lda
