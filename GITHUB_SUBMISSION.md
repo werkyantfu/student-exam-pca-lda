@@ -13,8 +13,8 @@ git init
 git add .
 git commit -m "Add PCA and LDA analysis on student dataset"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/student-exam-pca-lda.git
+git remote add origin https://github.com/werkyantfu/student-exam-pca-lda.git
 git push -u origin main
 ```
-3. Replace YOUR-USERNAME and the repository name with your own.
+3. Replace werkyantfu and the repository name with your own.
 4. Send the repository link to your teacher.
